@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Gratis blockerare för annonser, spårare och popup-fönster. Paus per webbplats, regionala filter, inget konto, inga servrar."
+ },
+ "protectionTitle": {
+  "message": "Skydd på den här webbplatsen"
+ },
+ "countLabel": {
+  "message": "Blockeringar på den här sidan (senaste 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Räknaren är inte tillgänglig på den här sidan"
+ },
+ "checking": {
+  "message": "Kontrollerar regler..."
+ },
+ "update": {
+  "message": "Uppdatera"
+ },
+ "reset": {
+  "message": "Återställ"
+ },
+ "imageLabel": {
+  "message": "Analysera explicita annonsbilder"
+ },
+ "imageTitle": {
+  "message": "Valfri klassificering på enheten av annonsbilder från tredje part."
+ },
+ "imageDisclosure": {
+  "message": "Valfritt: bilder hämtas från sina servrar och analyseras på den här enheten. Vetoly tar inte emot bilderna."
+ },
+ "popupsLabel": {
+  "message": "Stäng blockerade popup-flikar"
+ },
+ "popupsTitle": {
+  "message": "Stänger flikar som en sida öppnat själv när målet blockeras. Flikar du öppnar själv stängs aldrig."
+ },
+ "active": {
+  "message": "Aktivt på $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Pausat på $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Inte tillgängligt på den här sidan"
+ },
+ "trackingLabel": {
+  "message": "Ta bort spårningsparametrar från länkar"
+ },
+ "trackingTitle": {
+  "message": "Tar bort utm_*, fbclid, gclid och liknande från adresserna till sidor du öppnar."
+ },
+ "zapButton": {
+  "message": "Dölj ett element"
+ },
+ "zapRestore": {
+  "message": "Återställ dolda element ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Klicka på elementet du vill dölja. Esc avbryter."
+ },
+ "zapDone": {
+  "message": "Dolt. Öppna Vetoly igen för att återställa."
+ },
+ "statusCounts": {
+  "message": "$NET$ nätverksregler · $COS$ döljregler",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Utökad uppsättning aktiv"
+ },
+ "statusNsfw": {
+  "message": "NSFW-skydd aktivt"
+ },
+ "statusUpdated": {
+  "message": "Uppdaterad: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Aldrig"
+ },
+ "updateProblem": {
+  "message": "Det gick inte att uppdatera reglerna; sparade regler förblir aktiva."
+ },
+ "statusError": {
+  "message": "Det går inte att läsa status"
+ },
+ "toggleFailed": {
+  "message": "Det gick inte att ändra inställningen för den här webbplatsen"
+ }
+}

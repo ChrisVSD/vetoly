@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Bezplatný blokátor reklam, sledovačů a vyskakovacích oken. Pozastavení pro web, regionální filtry, bez účtu a serverů."
+ },
+ "protectionTitle": {
+  "message": "Ochrana na tomto webu"
+ },
+ "countLabel": {
+  "message": "Zablokováno na této stránce (posledních 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Počítadlo není na této stránce k dispozici"
+ },
+ "checking": {
+  "message": "Kontrola pravidel..."
+ },
+ "update": {
+  "message": "Aktualizovat"
+ },
+ "reset": {
+  "message": "Obnovit"
+ },
+ "imageLabel": {
+  "message": "Analyzovat explicitní reklamní obrázky"
+ },
+ "imageTitle": {
+  "message": "Volitelná klasifikace reklamních obrázků třetích stran v zařízení."
+ },
+ "imageDisclosure": {
+  "message": "Volitelné: obrázky se stahují z jejich serverů a analyzují v tomto zařízení. Vetoly je nedostává."
+ },
+ "popupsLabel": {
+  "message": "Zavírat blokované vyskakovací karty"
+ },
+ "popupsTitle": {
+  "message": "Zavře karty, které stránka otevřela sama, pokud je jejich cíl blokován. Karty, které otevřete sami, se nikdy nezavírají."
+ },
+ "active": {
+  "message": "Aktivní na $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Pozastaveno na $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Na této stránce není k dispozici"
+ },
+ "trackingLabel": {
+  "message": "Odstraňovat sledovací parametry z odkazů"
+ },
+ "trackingTitle": {
+  "message": "Odstraní utm_*, fbclid, gclid a podobné z adres stránek, které otevřete."
+ },
+ "zapButton": {
+  "message": "Skrýt prvek"
+ },
+ "zapRestore": {
+  "message": "Obnovit skryté prvky ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Klikněte na prvek, který chcete skrýt. Esc zruší."
+ },
+ "zapDone": {
+  "message": "Skryto. Pro obnovení znovu otevřete Vetoly."
+ },
+ "statusCounts": {
+  "message": "$NET$ síťových pravidel · $COS$ pravidel skrývání",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Rozšířená sada aktivní"
+ },
+ "statusNsfw": {
+  "message": "Ochrana NSFW aktivní"
+ },
+ "statusUpdated": {
+  "message": "Aktualizováno: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Nikdy"
+ },
+ "updateProblem": {
+  "message": "Pravidla se nepodařilo aktualizovat; uložená pravidla zůstávají aktivní."
+ },
+ "statusError": {
+  "message": "Stav nelze přečíst"
+ },
+ "toggleFailed": {
+  "message": "Nastavení pro tento web nelze změnit"
+ }
+}

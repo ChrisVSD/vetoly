@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Chặn quảng cáo, trình theo dõi và cửa sổ bật lên miễn phí. Tạm dừng theo trang, bộ lọc khu vực, không tài khoản, không máy chủ."
+ },
+ "protectionTitle": {
+  "message": "Bảo vệ trên trang này"
+ },
+ "countLabel": {
+  "message": "Lượt chặn trên trang này (5 phút gần nhất)"
+ },
+ "counterUnavailable": {
+  "message": "Không có bộ đếm trên trang này"
+ },
+ "checking": {
+  "message": "Đang kiểm tra quy tắc..."
+ },
+ "update": {
+  "message": "Cập nhật"
+ },
+ "reset": {
+  "message": "Đặt lại"
+ },
+ "imageLabel": {
+  "message": "Phân tích hình ảnh quảng cáo nhạy cảm"
+ },
+ "imageTitle": {
+  "message": "Tùy chọn phân loại hình quảng cáo của bên thứ ba ngay trên thiết bị."
+ },
+ "imageDisclosure": {
+  "message": "Tùy chọn: hình ảnh được tải từ máy chủ của chúng và phân tích trên thiết bị này. Vetoly không nhận hình ảnh."
+ },
+ "popupsLabel": {
+  "message": "Đóng tab bật lên bị chặn"
+ },
+ "popupsTitle": {
+  "message": "Đóng các tab do trang tự mở khi đích đến bị chặn. Tab bạn tự mở sẽ không bao giờ bị đóng."
+ },
+ "active": {
+  "message": "Đang bật trên $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Đã tạm dừng trên $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Không khả dụng trên trang này"
+ },
+ "trackingLabel": {
+  "message": "Xóa tham số theo dõi khỏi liên kết"
+ },
+ "trackingTitle": {
+  "message": "Xóa utm_*, fbclid, gclid và các tham số tương tự khỏi địa chỉ trang bạn mở."
+ },
+ "zapButton": {
+  "message": "Ẩn một phần tử"
+ },
+ "zapRestore": {
+  "message": "Khôi phục phần tử đã ẩn ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Nhấp vào phần tử cần ẩn. Nhấn Esc để hủy."
+ },
+ "zapDone": {
+  "message": "Đã ẩn. Mở lại Vetoly để khôi phục."
+ },
+ "statusCounts": {
+  "message": "$NET$ quy tắc mạng · $COS$ quy tắc ẩn",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Bộ mở rộng đang bật"
+ },
+ "statusNsfw": {
+  "message": "Bảo vệ NSFW đang bật"
+ },
+ "statusUpdated": {
+  "message": "Cập nhật: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Chưa bao giờ"
+ },
+ "updateProblem": {
+  "message": "Không thể cập nhật quy tắc; quy tắc đã lưu vẫn hoạt động."
+ },
+ "statusError": {
+  "message": "Không thể đọc trạng thái"
+ },
+ "toggleFailed": {
+  "message": "Không thể thay đổi cài đặt cho trang này"
+ }
+}

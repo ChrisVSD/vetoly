@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Безкоштовний блокувальник реклами, трекерів і спливних вікон. Пауза для сайту, регіональні фільтри, без акаунта й серверів."
+ },
+ "protectionTitle": {
+  "message": "Захист на цьому сайті"
+ },
+ "countLabel": {
+  "message": "Блокувань на цій сторінці (останні 5 хв)"
+ },
+ "counterUnavailable": {
+  "message": "Лічильник недоступний на цій сторінці"
+ },
+ "checking": {
+  "message": "Перевірка правил..."
+ },
+ "update": {
+  "message": "Оновити"
+ },
+ "reset": {
+  "message": "Скинути"
+ },
+ "imageLabel": {
+  "message": "Аналізувати відверті рекламні зображення"
+ },
+ "imageTitle": {
+  "message": "Необов’язкова класифікація сторонніх рекламних зображень на пристрої."
+ },
+ "imageDisclosure": {
+  "message": "За бажанням: зображення завантажуються з їхніх серверів і аналізуються на цьому пристрої. Vetoly їх не отримує."
+ },
+ "popupsLabel": {
+  "message": "Закривати заблоковані спливні вкладки"
+ },
+ "popupsTitle": {
+  "message": "Закриває вкладки, які сторінка відкрила сама, якщо їхню адресу заблоковано. Вкладки, які ви відкриваєте самі, не закриваються."
+ },
+ "active": {
+  "message": "Увімкнено на $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Пауза на $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Недоступно на цій сторінці"
+ },
+ "trackingLabel": {
+  "message": "Видаляти параметри відстеження з посилань"
+ },
+ "trackingTitle": {
+  "message": "Видаляє utm_*, fbclid, gclid та подібні параметри з адрес сторінок, які ви відкриваєте."
+ },
+ "zapButton": {
+  "message": "Приховати елемент"
+ },
+ "zapRestore": {
+  "message": "Повернути приховані елементи ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Натисніть елемент, який потрібно приховати. Esc — скасувати."
+ },
+ "zapDone": {
+  "message": "Приховано. Відкрийте Vetoly знову, щоб повернути."
+ },
+ "statusCounts": {
+  "message": "$NET$ мережевих правил · $COS$ правил приховування",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Розширений набір увімкнено"
+ },
+ "statusNsfw": {
+  "message": "Захист NSFW увімкнено"
+ },
+ "statusUpdated": {
+  "message": "Оновлено: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Ніколи"
+ },
+ "updateProblem": {
+  "message": "Не вдалося оновити правила; збережені правила продовжують діяти."
+ },
+ "statusError": {
+  "message": "Не вдалося прочитати стан"
+ },
+ "toggleFailed": {
+  "message": "Не вдалося змінити налаштування для цього сайту"
+ }
+}

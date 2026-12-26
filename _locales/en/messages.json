@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Free ad, tracker and pop-up blocker. Pause per site, regional filters, no account, no servers."
+ },
+ "protectionTitle": {
+  "message": "Protection on this site"
+ },
+ "countLabel": {
+  "message": "Block matches on this page (last 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Counter unavailable on this page"
+ },
+ "checking": {
+  "message": "Checking rules..."
+ },
+ "update": {
+  "message": "Update"
+ },
+ "reset": {
+  "message": "Reset"
+ },
+ "imageLabel": {
+  "message": "Analyze explicit ad images"
+ },
+ "imageTitle": {
+  "message": "Optional on-device classification of third-party ad images."
+ },
+ "imageDisclosure": {
+  "message": "Opt-in: candidate images are downloaded from their hosts and analyzed on this device. Vetoly does not receive the image."
+ },
+ "popupsLabel": {
+  "message": "Close blocked pop-up tabs"
+ },
+ "popupsTitle": {
+  "message": "Closes tabs that a page opened on its own when their destination is blocked. Tabs you open yourself are never closed."
+ },
+ "active": {
+  "message": "Active on $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Paused on $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Not available on this page"
+ },
+ "trackingLabel": {
+  "message": "Remove tracking parameters from links"
+ },
+ "trackingTitle": {
+  "message": "Removes utm_*, fbclid, gclid and similar parameters from the addresses of pages you open."
+ },
+ "zapButton": {
+  "message": "Hide an element"
+ },
+ "zapRestore": {
+  "message": "Restore hidden elements ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Click the element to hide. Esc cancels."
+ },
+ "zapDone": {
+  "message": "Hidden. Reopen Vetoly to restore."
+ },
+ "statusCounts": {
+  "message": "$NET$ network rules · $COS$ hiding rules",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Extended set active"
+ },
+ "statusNsfw": {
+  "message": "NSFW protection active"
+ },
+ "statusUpdated": {
+  "message": "Updated: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Never"
+ },
+ "updateProblem": {
+  "message": "Could not update rules; saved rules stay active."
+ },
+ "statusError": {
+  "message": "Unable to read status"
+ },
+ "toggleFailed": {
+  "message": "Could not change the setting for this site"
+ }
+}

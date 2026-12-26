@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Pemblokir iklan, pelacak, dan pop-up gratis. Jeda per situs, filter regional, tanpa akun, tanpa server."
+ },
+ "protectionTitle": {
+  "message": "Perlindungan di situs ini"
+ },
+ "countLabel": {
+  "message": "Pemblokiran di halaman ini (5 menit terakhir)"
+ },
+ "counterUnavailable": {
+  "message": "Penghitung tidak tersedia di halaman ini"
+ },
+ "checking": {
+  "message": "Memeriksa aturan..."
+ },
+ "update": {
+  "message": "Perbarui"
+ },
+ "reset": {
+  "message": "Atur ulang"
+ },
+ "imageLabel": {
+  "message": "Analisis gambar iklan vulgar"
+ },
+ "imageTitle": {
+  "message": "Klasifikasi opsional di perangkat untuk gambar iklan pihak ketiga."
+ },
+ "imageDisclosure": {
+  "message": "Opsional: gambar diunduh dari servernya dan dianalisis di perangkat ini. Vetoly tidak menerima gambar tersebut."
+ },
+ "popupsLabel": {
+  "message": "Tutup tab pop-up yang diblokir"
+ },
+ "popupsTitle": {
+  "message": "Menutup tab yang dibuka sendiri oleh halaman saat tujuannya diblokir. Tab yang Anda buka sendiri tidak pernah ditutup."
+ },
+ "active": {
+  "message": "Aktif di $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Dijeda di $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Tidak tersedia di halaman ini"
+ },
+ "trackingLabel": {
+  "message": "Hapus parameter pelacakan dari tautan"
+ },
+ "trackingTitle": {
+  "message": "Menghapus utm_*, fbclid, gclid, dan sejenisnya dari alamat halaman yang Anda buka."
+ },
+ "zapButton": {
+  "message": "Sembunyikan elemen"
+ },
+ "zapRestore": {
+  "message": "Pulihkan elemen tersembunyi ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Klik elemen yang ingin disembunyikan. Esc untuk batal."
+ },
+ "zapDone": {
+  "message": "Disembunyikan. Buka Vetoly lagi untuk memulihkan."
+ },
+ "statusCounts": {
+  "message": "$NET$ aturan jaringan · $COS$ aturan penyembunyian",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Set lanjutan aktif"
+ },
+ "statusNsfw": {
+  "message": "Perlindungan NSFW aktif"
+ },
+ "statusUpdated": {
+  "message": "Diperbarui: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Belum pernah"
+ },
+ "updateProblem": {
+  "message": "Aturan tidak dapat diperbarui; aturan tersimpan tetap aktif."
+ },
+ "statusError": {
+  "message": "Status tidak dapat dibaca"
+ },
+ "toggleFailed": {
+  "message": "Pengaturan untuk situs ini tidak dapat diubah"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "حاجب مجاني للإعلانات والمتتبعات والنوافذ المنبثقة. إيقاف مؤقت لكل موقع وقوائم إقليمية وبلا حساب."
+ },
+ "protectionTitle": {
+  "message": "الحماية على هذا الموقع"
+ },
+ "countLabel": {
+  "message": "عمليات الحظر في هذه الصفحة (آخر 5 دقائق)"
+ },
+ "counterUnavailable": {
+  "message": "العداد غير متاح في هذه الصفحة"
+ },
+ "checking": {
+  "message": "جارٍ فحص القواعد..."
+ },
+ "update": {
+  "message": "تحديث"
+ },
+ "reset": {
+  "message": "إعادة تعيين"
+ },
+ "imageLabel": {
+  "message": "تحليل صور الإعلانات الفاضحة"
+ },
+ "imageTitle": {
+  "message": "تصنيف اختياري على الجهاز لصور إعلانات الجهات الخارجية."
+ },
+ "imageDisclosure": {
+  "message": "اختياري: تُنزَّل الصور من خوادمها وتُحلَّل على هذا الجهاز. لا تستلم Vetoly الصور."
+ },
+ "popupsLabel": {
+  "message": "إغلاق علامات التبويب المنبثقة المحظورة"
+ },
+ "popupsTitle": {
+  "message": "يغلق علامات التبويب التي فتحتها الصفحة تلقائيًا عند حظر وجهتها. لا تُغلق علامات التبويب التي تفتحها بنفسك."
+ },
+ "active": {
+  "message": "مفعّلة على $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "متوقفة مؤقتًا على $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "غير متاح في هذه الصفحة"
+ },
+ "trackingLabel": {
+  "message": "إزالة معلمات التتبع من الروابط"
+ },
+ "trackingTitle": {
+  "message": "يزيل utm_* وfbclid وgclid وما شابهها من عناوين الصفحات التي تفتحها."
+ },
+ "zapButton": {
+  "message": "إخفاء عنصر"
+ },
+ "zapRestore": {
+  "message": "استعادة العناصر المخفية ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "انقر على العنصر المراد إخفاؤه. Esc للإلغاء."
+ },
+ "zapDone": {
+  "message": "تم الإخفاء. أعد فتح Vetoly للاستعادة."
+ },
+ "statusCounts": {
+  "message": "$NET$ قاعدة شبكة · $COS$ قاعدة إخفاء",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "المجموعة الموسعة مفعّلة"
+ },
+ "statusNsfw": {
+  "message": "حماية NSFW مفعّلة"
+ },
+ "statusUpdated": {
+  "message": "آخر تحديث: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "أبدًا"
+ },
+ "updateProblem": {
+  "message": "تعذّر تحديث القواعد؛ تبقى القواعد المحفوظة فعّالة."
+ },
+ "statusError": {
+  "message": "تعذّرت قراءة الحالة"
+ },
+ "toggleFailed": {
+  "message": "تعذّر تغيير الإعداد لهذا الموقع"
+ }
+}

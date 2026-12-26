@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Darmowy bloker reklam, trackerów i wyskakujących okien. Pauza dla witryny, filtry regionalne, bez konta."
+ },
+ "protectionTitle": {
+  "message": "Ochrona na tej stronie"
+ },
+ "countLabel": {
+  "message": "Zablokowane na tej stronie (ostatnie 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Licznik niedostępny na tej stronie"
+ },
+ "checking": {
+  "message": "Sprawdzanie reguł..."
+ },
+ "update": {
+  "message": "Aktualizuj"
+ },
+ "reset": {
+  "message": "Resetuj"
+ },
+ "imageLabel": {
+  "message": "Analizuj nieodpowiednie obrazy reklam"
+ },
+ "imageTitle": {
+  "message": "Opcjonalna klasyfikacja obrazów reklam stron trzecich na urządzeniu."
+ },
+ "imageDisclosure": {
+  "message": "Opcjonalnie: obrazy są pobierane z ich serwerów i analizowane na tym urządzeniu. Vetoly ich nie otrzymuje."
+ },
+ "popupsLabel": {
+  "message": "Zamykaj zablokowane karty z wyskakującymi oknami"
+ },
+ "popupsTitle": {
+  "message": "Zamyka karty otwarte przez stronę samodzielnie, gdy ich cel jest zablokowany. Karty otwarte przez Ciebie nigdy nie są zamykane."
+ },
+ "active": {
+  "message": "Aktywna na $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Wstrzymana na $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Niedostępne na tej stronie"
+ },
+ "trackingLabel": {
+  "message": "Usuwaj parametry śledzące z linków"
+ },
+ "trackingTitle": {
+  "message": "Usuwa utm_*, fbclid, gclid i podobne z adresów otwieranych stron."
+ },
+ "zapButton": {
+  "message": "Ukryj element"
+ },
+ "zapRestore": {
+  "message": "Przywróć ukryte elementy ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Kliknij element do ukrycia. Esc anuluje."
+ },
+ "zapDone": {
+  "message": "Ukryto. Otwórz Vetoly ponownie, aby przywrócić."
+ },
+ "statusCounts": {
+  "message": "$NET$ reguł sieciowych · $COS$ reguł ukrywania",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Zestaw rozszerzony aktywny"
+ },
+ "statusNsfw": {
+  "message": "Ochrona NSFW aktywna"
+ },
+ "statusUpdated": {
+  "message": "Zaktualizowano: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Nigdy"
+ },
+ "updateProblem": {
+  "message": "Nie udało się zaktualizować reguł; zapisane reguły pozostają aktywne."
+ },
+ "statusError": {
+  "message": "Nie można odczytać stanu"
+ },
+ "toggleFailed": {
+  "message": "Nie udało się zmienić ustawienia dla tej witryny"
+ }
+}

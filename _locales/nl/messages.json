@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Gratis blokkeerder voor advertenties, trackers en pop-ups. Pauze per site, regionale filters, geen account."
+ },
+ "protectionTitle": {
+  "message": "Bescherming op deze site"
+ },
+ "countLabel": {
+  "message": "Blokkades op deze pagina (laatste 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Teller niet beschikbaar op deze pagina"
+ },
+ "checking": {
+  "message": "Regels controleren..."
+ },
+ "update": {
+  "message": "Bijwerken"
+ },
+ "reset": {
+  "message": "Resetten"
+ },
+ "imageLabel": {
+  "message": "Expliciete advertentieafbeeldingen analyseren"
+ },
+ "imageTitle": {
+  "message": "Optionele classificatie op het apparaat van advertentieafbeeldingen van derden."
+ },
+ "imageDisclosure": {
+  "message": "Optioneel: afbeeldingen worden van hun server gedownload en op dit apparaat geanalyseerd. Vetoly ontvangt ze niet."
+ },
+ "popupsLabel": {
+  "message": "Geblokkeerde pop-uptabbladen sluiten"
+ },
+ "popupsTitle": {
+  "message": "Sluit tabbladen die een pagina zelf opende als hun bestemming geblokkeerd is. Tabbladen die u zelf opent blijven open."
+ },
+ "active": {
+  "message": "Actief op $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Gepauzeerd op $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Niet beschikbaar op deze pagina"
+ },
+ "trackingLabel": {
+  "message": "Trackingparameters uit links verwijderen"
+ },
+ "trackingTitle": {
+  "message": "Verwijdert utm_*, fbclid, gclid en dergelijke uit de adressen van pagina's die u opent."
+ },
+ "zapButton": {
+  "message": "Element verbergen"
+ },
+ "zapRestore": {
+  "message": "Verborgen elementen herstellen ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Klik op het element dat u wilt verbergen. Esc annuleert."
+ },
+ "zapDone": {
+  "message": "Verborgen. Open Vetoly opnieuw om te herstellen."
+ },
+ "statusCounts": {
+  "message": "$NET$ netwerkregels · $COS$ verbergregels",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Uitgebreide set actief"
+ },
+ "statusNsfw": {
+  "message": "NSFW-bescherming actief"
+ },
+ "statusUpdated": {
+  "message": "Bijgewerkt: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Nooit"
+ },
+ "updateProblem": {
+  "message": "Regels bijwerken mislukt; opgeslagen regels blijven actief."
+ },
+ "statusError": {
+  "message": "Status niet leesbaar"
+ },
+ "toggleFailed": {
+  "message": "Instelling voor deze site kon niet worden gewijzigd"
+ }
+}

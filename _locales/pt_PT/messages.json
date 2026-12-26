@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Bloqueador gratuito de anúncios, rastreadores e pop-ups. Pausa por site, filtros regionais, sem conta nem servidores."
+ },
+ "protectionTitle": {
+  "message": "Proteção neste site"
+ },
+ "countLabel": {
+  "message": "Bloqueios nesta página (últimos 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Contador indisponível nesta página"
+ },
+ "checking": {
+  "message": "A verificar regras..."
+ },
+ "update": {
+  "message": "Atualizar"
+ },
+ "reset": {
+  "message": "Repor"
+ },
+ "imageLabel": {
+  "message": "Analisar imagens publicitárias explícitas"
+ },
+ "imageTitle": {
+  "message": "Classificação opcional, no dispositivo, de imagens publicitárias de terceiros."
+ },
+ "imageDisclosure": {
+  "message": "Opcional: as imagens são transferidas dos respetivos servidores e analisadas neste dispositivo. A Vetoly não as recebe."
+ },
+ "popupsLabel": {
+  "message": "Fechar separadores pop-up bloqueados"
+ },
+ "popupsTitle": {
+  "message": "Fecha separadores que uma página abriu sozinha quando o destino é bloqueado. Os separadores que abre nunca são fechados."
+ },
+ "active": {
+  "message": "Ativo em $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Em pausa em $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Indisponível nesta página"
+ },
+ "trackingLabel": {
+  "message": "Remover parâmetros de rastreio dos links"
+ },
+ "trackingTitle": {
+  "message": "Remove utm_*, fbclid, gclid e semelhantes dos endereços das páginas que abre."
+ },
+ "zapButton": {
+  "message": "Ocultar um elemento"
+ },
+ "zapRestore": {
+  "message": "Restaurar elementos ocultos ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Clique no elemento a ocultar. Esc cancela."
+ },
+ "zapDone": {
+  "message": "Ocultado. Abra a Vetoly novamente para restaurar."
+ },
+ "statusCounts": {
+  "message": "$NET$ regras de rede · $COS$ regras de ocultação",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Conjunto alargado ativo"
+ },
+ "statusNsfw": {
+  "message": "Proteção NSFW ativa"
+ },
+ "statusUpdated": {
+  "message": "Atualizado: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Nunca"
+ },
+ "updateProblem": {
+  "message": "Não foi possível atualizar as regras; as guardadas continuam ativas."
+ },
+ "statusError": {
+  "message": "Não foi possível ler o estado"
+ },
+ "toggleFailed": {
+  "message": "Não foi possível alterar a definição deste site"
+ }
+}

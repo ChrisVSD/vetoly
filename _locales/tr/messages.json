@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Ücretsiz reklam, izleyici ve açılır pencere engelleyici. Site bazlı duraklatma, bölgesel filtreler, hesap yok."
+ },
+ "protectionTitle": {
+  "message": "Bu sitede koruma"
+ },
+ "countLabel": {
+  "message": "Bu sayfadaki engellemeler (son 5 dk)"
+ },
+ "counterUnavailable": {
+  "message": "Sayaç bu sayfada kullanılamıyor"
+ },
+ "checking": {
+  "message": "Kurallar denetleniyor..."
+ },
+ "update": {
+  "message": "Güncelle"
+ },
+ "reset": {
+  "message": "Sıfırla"
+ },
+ "imageLabel": {
+  "message": "Müstehcen reklam görsellerini analiz et"
+ },
+ "imageTitle": {
+  "message": "Üçüncü taraf reklam görsellerinin isteğe bağlı, cihaz üzerinde sınıflandırılması."
+ },
+ "imageDisclosure": {
+  "message": "İsteğe bağlı: görseller kendi sunucularından indirilir ve bu cihazda analiz edilir. Vetoly görselleri almaz."
+ },
+ "popupsLabel": {
+  "message": "Engellenen açılır sekmeleri kapat"
+ },
+ "popupsTitle": {
+  "message": "Bir sayfanın kendiliğinden açtığı sekmeleri, hedefleri engellendiğinde kapatır. Sizin açtığınız sekmeler asla kapatılmaz."
+ },
+ "active": {
+  "message": "$HOST$ üzerinde etkin",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "$HOST$ üzerinde duraklatıldı",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Bu sayfada kullanılamıyor"
+ },
+ "trackingLabel": {
+  "message": "Bağlantılardaki izleme parametrelerini kaldır"
+ },
+ "trackingTitle": {
+  "message": "Açtığınız sayfaların adreslerinden utm_*, fbclid, gclid ve benzerlerini kaldırır."
+ },
+ "zapButton": {
+  "message": "Bir öğeyi gizle"
+ },
+ "zapRestore": {
+  "message": "Gizlenen öğeleri geri yükle ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Gizlenecek öğeye tıklayın. İptal için Esc."
+ },
+ "zapDone": {
+  "message": "Gizlendi. Geri yüklemek için Vetoly'yi yeniden açın."
+ },
+ "statusCounts": {
+  "message": "$NET$ ağ kuralı · $COS$ gizleme kuralı",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Genişletilmiş set etkin"
+ },
+ "statusNsfw": {
+  "message": "NSFW koruması etkin"
+ },
+ "statusUpdated": {
+  "message": "Güncellendi: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Hiç"
+ },
+ "updateProblem": {
+  "message": "Kurallar güncellenemedi; kayıtlı kurallar etkin kalır."
+ },
+ "statusError": {
+  "message": "Durum okunamadı"
+ },
+ "toggleFailed": {
+  "message": "Bu site için ayar değiştirilemedi"
+ }
+}

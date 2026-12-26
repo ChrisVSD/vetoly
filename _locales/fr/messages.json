@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Bloqueur gratuit de pubs, traqueurs et pop-ups. Pause par site, filtres régionaux, sans compte ni serveur."
+ },
+ "protectionTitle": {
+  "message": "Protection sur ce site"
+ },
+ "countLabel": {
+  "message": "Blocages sur cette page (5 dernières min)"
+ },
+ "counterUnavailable": {
+  "message": "Compteur indisponible sur cette page"
+ },
+ "checking": {
+  "message": "Vérification des règles..."
+ },
+ "update": {
+  "message": "Mettre à jour"
+ },
+ "reset": {
+  "message": "Réinitialiser"
+ },
+ "imageLabel": {
+  "message": "Analyser les images publicitaires explicites"
+ },
+ "imageTitle": {
+  "message": "Classification facultative, sur l'appareil, des images publicitaires tierces."
+ },
+ "imageDisclosure": {
+  "message": "Facultatif : les images sont téléchargées depuis leurs hôtes et analysées sur cet appareil. Vetoly ne les reçoit pas."
+ },
+ "popupsLabel": {
+  "message": "Fermer les onglets pop-up bloqués"
+ },
+ "popupsTitle": {
+  "message": "Ferme les onglets qu'une page a ouverts seule lorsque leur destination est bloquée. Les onglets que vous ouvrez ne sont jamais fermés."
+ },
+ "active": {
+  "message": "Actif sur $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "En pause sur $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Indisponible sur cette page"
+ },
+ "trackingLabel": {
+  "message": "Supprimer les paramètres de suivi des liens"
+ },
+ "trackingTitle": {
+  "message": "Supprime utm_*, fbclid, gclid et similaires des adresses des pages que vous ouvrez."
+ },
+ "zapButton": {
+  "message": "Masquer un élément"
+ },
+ "zapRestore": {
+  "message": "Restaurer les éléments masqués ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Cliquez sur l'élément à masquer. Échap annule."
+ },
+ "zapDone": {
+  "message": "Masqué. Rouvrez Vetoly pour restaurer."
+ },
+ "statusCounts": {
+  "message": "$NET$ règles réseau · $COS$ règles de masquage",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Ensemble étendu actif"
+ },
+ "statusNsfw": {
+  "message": "Protection NSFW active"
+ },
+ "statusUpdated": {
+  "message": "Mis à jour : $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Jamais"
+ },
+ "updateProblem": {
+  "message": "Mise à jour des règles impossible ; les règles enregistrées restent actives."
+ },
+ "statusError": {
+  "message": "Impossible de lire l'état"
+ },
+ "toggleFailed": {
+  "message": "Impossible de modifier le réglage pour ce site"
+ }
+}

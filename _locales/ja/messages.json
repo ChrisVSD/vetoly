@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "広告・トラッカー・ポップアップを無料でブロック。サイトごとの一時停止、地域別フィルター、アカウント不要。"
+ },
+ "protectionTitle": {
+  "message": "このサイトの保護"
+ },
+ "countLabel": {
+  "message": "このページのブロック数（直近5分）"
+ },
+ "counterUnavailable": {
+  "message": "このページではカウンターを利用できません"
+ },
+ "checking": {
+  "message": "ルールを確認中..."
+ },
+ "update": {
+  "message": "更新"
+ },
+ "reset": {
+  "message": "リセット"
+ },
+ "imageLabel": {
+  "message": "露骨な広告画像を解析する"
+ },
+ "imageTitle": {
+  "message": "サードパーティ広告画像を端末上で分類します（任意）。"
+ },
+ "imageDisclosure": {
+  "message": "任意：画像は配信元からダウンロードされ、この端末で解析されます。Vetolyが画像を受け取ることはありません。"
+ },
+ "popupsLabel": {
+  "message": "ブロックされたポップアップタブを閉じる"
+ },
+ "popupsTitle": {
+  "message": "ページが自動で開いたタブの移動先がブロックされた場合に閉じます。ご自身で開いたタブは閉じません。"
+ },
+ "active": {
+  "message": "$HOST$で有効",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "$HOST$で一時停止中",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "このページでは利用できません"
+ },
+ "trackingLabel": {
+  "message": "リンクから追跡パラメーターを削除"
+ },
+ "trackingTitle": {
+  "message": "開くページのアドレスから utm_*、fbclid、gclid などを削除します。"
+ },
+ "zapButton": {
+  "message": "要素を非表示にする"
+ },
+ "zapRestore": {
+  "message": "非表示の要素を元に戻す（$COUNT$）",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "非表示にする要素をクリックしてください。Escでキャンセル。"
+ },
+ "zapDone": {
+  "message": "非表示にしました。元に戻すにはVetolyを開き直してください。"
+ },
+ "statusCounts": {
+  "message": "ネットワークルール $NET$ 件 · 非表示ルール $COS$ 件",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "拡張セット有効"
+ },
+ "statusNsfw": {
+  "message": "NSFW保護が有効"
+ },
+ "statusUpdated": {
+  "message": "更新日時：$DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "なし"
+ },
+ "updateProblem": {
+  "message": "ルールを更新できませんでした。保存済みのルールが引き続き有効です。"
+ },
+ "statusError": {
+  "message": "状態を読み取れません"
+ },
+ "toggleFailed": {
+  "message": "このサイトの設定を変更できませんでした"
+ }
+}

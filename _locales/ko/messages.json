@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "광고, 추적기, 팝업을 무료로 차단합니다. 사이트별 일시중지, 지역별 필터, 계정 불필요."
+ },
+ "protectionTitle": {
+  "message": "이 사이트의 보호"
+ },
+ "countLabel": {
+  "message": "이 페이지의 차단 수(최근 5분)"
+ },
+ "counterUnavailable": {
+  "message": "이 페이지에서는 카운터를 사용할 수 없음"
+ },
+ "checking": {
+  "message": "규칙 확인 중..."
+ },
+ "update": {
+  "message": "업데이트"
+ },
+ "reset": {
+  "message": "초기화"
+ },
+ "imageLabel": {
+  "message": "선정적인 광고 이미지 분석"
+ },
+ "imageTitle": {
+  "message": "타사 광고 이미지를 기기에서 분류합니다(선택 사항)."
+ },
+ "imageDisclosure": {
+  "message": "선택 사항: 이미지는 해당 서버에서 다운로드되어 이 기기에서 분석됩니다. Vetoly는 이미지를 받지 않습니다."
+ },
+ "popupsLabel": {
+  "message": "차단된 팝업 탭 닫기"
+ },
+ "popupsTitle": {
+  "message": "페이지가 스스로 연 탭의 목적지가 차단되면 닫습니다. 직접 연 탭은 닫지 않습니다."
+ },
+ "active": {
+  "message": "$HOST$에서 사용 중",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "$HOST$에서 일시중지됨",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "이 페이지에서는 사용할 수 없음"
+ },
+ "trackingLabel": {
+  "message": "링크에서 추적 매개변수 제거"
+ },
+ "trackingTitle": {
+  "message": "열려는 페이지 주소에서 utm_*, fbclid, gclid 등을 제거합니다."
+ },
+ "zapButton": {
+  "message": "요소 숨기기"
+ },
+ "zapRestore": {
+  "message": "숨긴 요소 복원($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "숨길 요소를 클릭하세요. 취소는 Esc."
+ },
+ "zapDone": {
+  "message": "숨겼습니다. 복원하려면 Vetoly를 다시 여세요."
+ },
+ "statusCounts": {
+  "message": "네트워크 규칙 $NET$개 · 숨김 규칙 $COS$개",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "확장 세트 사용 중"
+ },
+ "statusNsfw": {
+  "message": "NSFW 보호 사용 중"
+ },
+ "statusUpdated": {
+  "message": "업데이트: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "없음"
+ },
+ "updateProblem": {
+  "message": "규칙을 업데이트할 수 없습니다. 저장된 규칙이 계속 적용됩니다."
+ },
+ "statusError": {
+  "message": "상태를 읽을 수 없음"
+ },
+ "toggleFailed": {
+  "message": "이 사이트의 설정을 변경할 수 없습니다"
+ }
+}

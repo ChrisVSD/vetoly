@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Δωρεάν αποκλεισμός διαφημίσεων, trackers και pop-up. Παύση ανά site, τοπικά φίλτρα, χωρίς λογαριασμό ή servers."
+ },
+ "protectionTitle": {
+  "message": "Προστασία σε αυτή την ιστοσελίδα"
+ },
+ "countLabel": {
+  "message": "Αποκλεισμοί σε αυτή τη σελίδα (τελευταία 5 λεπτά)"
+ },
+ "counterUnavailable": {
+  "message": "Ο μετρητής δεν είναι διαθέσιμος εδώ"
+ },
+ "checking": {
+  "message": "Έλεγχος κανόνων..."
+ },
+ "update": {
+  "message": "Ενημέρωση"
+ },
+ "reset": {
+  "message": "Επαναφορά"
+ },
+ "imageLabel": {
+  "message": "Ανάλυση ακατάλληλων εικόνων διαφημίσεων"
+ },
+ "imageTitle": {
+  "message": "Προαιρετική ανάλυση εικόνων διαφημίσεων τρίτων στη συσκευή."
+ },
+ "imageDisclosure": {
+  "message": "Προαιρετικό: οι εικόνες κατεβαίνουν από τους διακομιστές τους και αναλύονται στη συσκευή σου. Η Vetoly δεν τις λαμβάνει."
+ },
+ "popupsLabel": {
+  "message": "Κλείσιμο μπλοκαρισμένων καρτελών pop-up"
+ },
+ "popupsTitle": {
+  "message": "Κλείνει καρτέλες που άνοιξε μόνη της μια σελίδα όταν ο προορισμός τους μπλοκάρεται. Οι καρτέλες που ανοίγεις εσύ δεν κλείνουν ποτέ."
+ },
+ "active": {
+  "message": "Ενεργή στο $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Σε παύση στο $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Μη διαθέσιμο σε αυτή τη σελίδα"
+ },
+ "trackingLabel": {
+  "message": "Αφαίρεση παραμέτρων παρακολούθησης από συνδέσμους"
+ },
+ "trackingTitle": {
+  "message": "Αφαιρεί τα utm_*, fbclid, gclid και παρόμοια από τις διευθύνσεις των σελίδων που ανοίγεις."
+ },
+ "zapButton": {
+  "message": "Απόκρυψη στοιχείου"
+ },
+ "zapRestore": {
+  "message": "Επαναφορά κρυμμένων στοιχείων ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Κάνε κλικ στο στοιχείο που θα κρυφτεί. Esc για ακύρωση."
+ },
+ "zapDone": {
+  "message": "Κρύφτηκε. Άνοιξε ξανά τη Vetoly για επαναφορά."
+ },
+ "statusCounts": {
+  "message": "$NET$ κανόνες δικτύου · $COS$ κανόνες απόκρυψης",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Ενεργό εκτεταμένο σύνολο"
+ },
+ "statusNsfw": {
+  "message": "Ενεργή προστασία NSFW"
+ },
+ "statusUpdated": {
+  "message": "Ενημερώθηκε: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Ποτέ"
+ },
+ "updateProblem": {
+  "message": "Αδυναμία ενημέρωσης κανόνων· παραμένουν ενεργοί οι αποθηκευμένοι."
+ },
+ "statusError": {
+  "message": "Αδυναμία ανάγνωσης κατάστασης"
+ },
+ "toggleFailed": {
+  "message": "Αδυναμία αλλαγής της ρύθμισης για αυτή την ιστοσελίδα"
+ }
+}

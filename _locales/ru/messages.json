@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Бесплатный блокировщик рекламы, трекеров и всплывающих окон. Пауза для сайта, региональные фильтры, без аккаунта."
+ },
+ "protectionTitle": {
+  "message": "Защита на этом сайте"
+ },
+ "countLabel": {
+  "message": "Блокировок на этой странице (последние 5 мин)"
+ },
+ "counterUnavailable": {
+  "message": "Счётчик недоступен на этой странице"
+ },
+ "checking": {
+  "message": "Проверка правил..."
+ },
+ "update": {
+  "message": "Обновить"
+ },
+ "reset": {
+  "message": "Сбросить"
+ },
+ "imageLabel": {
+  "message": "Анализировать откровенные рекламные изображения"
+ },
+ "imageTitle": {
+  "message": "Необязательная классификация сторонних рекламных изображений на устройстве."
+ },
+ "imageDisclosure": {
+  "message": "По желанию: изображения загружаются с их серверов и анализируются на этом устройстве. Vetoly их не получает."
+ },
+ "popupsLabel": {
+  "message": "Закрывать заблокированные всплывающие вкладки"
+ },
+ "popupsTitle": {
+  "message": "Закрывает вкладки, которые страница открыла сама, если их адрес заблокирован. Открытые вами вкладки не закрываются."
+ },
+ "active": {
+  "message": "Включена на $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Пауза на $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Недоступно на этой странице"
+ },
+ "trackingLabel": {
+  "message": "Удалять параметры отслеживания из ссылок"
+ },
+ "trackingTitle": {
+  "message": "Удаляет utm_*, fbclid, gclid и похожие параметры из адресов открываемых страниц."
+ },
+ "zapButton": {
+  "message": "Скрыть элемент"
+ },
+ "zapRestore": {
+  "message": "Вернуть скрытые элементы ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Нажмите на элемент, который нужно скрыть. Esc — отмена."
+ },
+ "zapDone": {
+  "message": "Скрыто. Откройте Vetoly снова, чтобы вернуть."
+ },
+ "statusCounts": {
+  "message": "$NET$ сетевых правил · $COS$ правил скрытия",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Расширенный набор включён"
+ },
+ "statusNsfw": {
+  "message": "Защита NSFW включена"
+ },
+ "statusUpdated": {
+  "message": "Обновлено: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Никогда"
+ },
+ "updateProblem": {
+  "message": "Не удалось обновить правила; сохранённые правила продолжают действовать."
+ },
+ "statusError": {
+  "message": "Не удалось прочитать состояние"
+ },
+ "toggleFailed": {
+  "message": "Не удалось изменить настройку для этого сайта"
+ }
+}

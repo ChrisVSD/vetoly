@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "免费拦截广告、跟踪器和弹出窗口。支持按网站暂停和地区过滤列表，无需账号和服务器。"
+ },
+ "protectionTitle": {
+  "message": "此网站的保护"
+ },
+ "countLabel": {
+  "message": "本页拦截次数（最近 5 分钟）"
+ },
+ "counterUnavailable": {
+  "message": "此页面无法使用计数器"
+ },
+ "checking": {
+  "message": "正在检查规则..."
+ },
+ "update": {
+  "message": "更新"
+ },
+ "reset": {
+  "message": "重置"
+ },
+ "imageLabel": {
+  "message": "分析露骨的广告图片"
+ },
+ "imageTitle": {
+  "message": "可选：在本设备上对第三方广告图片进行分类。"
+ },
+ "imageDisclosure": {
+  "message": "可选：图片会从其服务器下载并在本设备上分析。Vetoly 不会接收这些图片。"
+ },
+ "popupsLabel": {
+  "message": "关闭被拦截的弹出标签页"
+ },
+ "popupsTitle": {
+  "message": "当页面自行打开的标签页目标被拦截时将其关闭。您自己打开的标签页不会被关闭。"
+ },
+ "active": {
+  "message": "在 $HOST$ 上已启用",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "在 $HOST$ 上已暂停",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "此页面不可用"
+ },
+ "trackingLabel": {
+  "message": "移除链接中的跟踪参数"
+ },
+ "trackingTitle": {
+  "message": "从您打开的网页地址中移除 utm_*、fbclid、gclid 等参数。"
+ },
+ "zapButton": {
+  "message": "隐藏元素"
+ },
+ "zapRestore": {
+  "message": "恢复已隐藏的元素（$COUNT$）",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "点击要隐藏的元素。按 Esc 取消。"
+ },
+ "zapDone": {
+  "message": "已隐藏。重新打开 Vetoly 可恢复。"
+ },
+ "statusCounts": {
+  "message": "$NET$ 条网络规则 · $COS$ 条隐藏规则",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "扩展规则集已启用"
+ },
+ "statusNsfw": {
+  "message": "NSFW 保护已启用"
+ },
+ "statusUpdated": {
+  "message": "更新时间：$DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "从未"
+ },
+ "updateProblem": {
+  "message": "无法更新规则；已保存的规则仍然有效。"
+ },
+ "statusError": {
+  "message": "无法读取状态"
+ },
+ "toggleFailed": {
+  "message": "无法更改此网站的设置"
+ }
+}

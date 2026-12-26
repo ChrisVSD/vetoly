@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Kostenloser Blocker für Werbung, Tracker und Pop-ups. Pause pro Seite, regionale Filter, ohne Konto und Server."
+ },
+ "protectionTitle": {
+  "message": "Schutz auf dieser Seite"
+ },
+ "countLabel": {
+  "message": "Blockierungen auf dieser Seite (letzte 5 Min.)"
+ },
+ "counterUnavailable": {
+  "message": "Zähler auf dieser Seite nicht verfügbar"
+ },
+ "checking": {
+  "message": "Regeln werden geprüft..."
+ },
+ "update": {
+  "message": "Aktualisieren"
+ },
+ "reset": {
+  "message": "Zurücksetzen"
+ },
+ "imageLabel": {
+  "message": "Anstößige Werbebilder analysieren"
+ },
+ "imageTitle": {
+  "message": "Optionale Klassifizierung von Werbebildern Dritter auf dem Gerät."
+ },
+ "imageDisclosure": {
+  "message": "Optional: Bilder werden von ihren Servern geladen und auf diesem Gerät analysiert. Vetoly erhält die Bilder nicht."
+ },
+ "popupsLabel": {
+  "message": "Blockierte Pop-up-Tabs schließen"
+ },
+ "popupsTitle": {
+  "message": "Schließt Tabs, die eine Seite selbst geöffnet hat, wenn ihr Ziel blockiert wird. Tabs, die Sie selbst öffnen, bleiben offen."
+ },
+ "active": {
+  "message": "Aktiv auf $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "Pausiert auf $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "Auf dieser Seite nicht verfügbar"
+ },
+ "trackingLabel": {
+  "message": "Tracking-Parameter aus Links entfernen"
+ },
+ "trackingTitle": {
+  "message": "Entfernt utm_*, fbclid, gclid und Ähnliches aus den Adressen geöffneter Seiten."
+ },
+ "zapButton": {
+  "message": "Element ausblenden"
+ },
+ "zapRestore": {
+  "message": "Ausgeblendete Elemente wiederherstellen ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Klicken Sie auf das auszublendende Element. Esc bricht ab."
+ },
+ "zapDone": {
+  "message": "Ausgeblendet. Öffnen Sie Vetoly erneut zum Wiederherstellen."
+ },
+ "statusCounts": {
+  "message": "$NET$ Netzwerkregeln · $COS$ Ausblendregeln",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Erweiterter Satz aktiv"
+ },
+ "statusNsfw": {
+  "message": "NSFW-Schutz aktiv"
+ },
+ "statusUpdated": {
+  "message": "Aktualisiert: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Nie"
+ },
+ "updateProblem": {
+  "message": "Regeln konnten nicht aktualisiert werden; gespeicherte Regeln bleiben aktiv."
+ },
+ "statusError": {
+  "message": "Status nicht lesbar"
+ },
+ "toggleFailed": {
+  "message": "Einstellung für diese Seite konnte nicht geändert werden"
+ }
+}

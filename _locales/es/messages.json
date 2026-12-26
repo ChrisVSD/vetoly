@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "Bloqueador gratuito de anuncios, rastreadores y pop-ups. Pausa por sitio, filtros regionales, sin cuenta ni servidores."
+ },
+ "protectionTitle": {
+  "message": "Protección en este sitio"
+ },
+ "countLabel": {
+  "message": "Bloqueos en esta página (últimos 5 min)"
+ },
+ "counterUnavailable": {
+  "message": "Contador no disponible en esta página"
+ },
+ "checking": {
+  "message": "Comprobando reglas..."
+ },
+ "update": {
+  "message": "Actualizar"
+ },
+ "reset": {
+  "message": "Restablecer"
+ },
+ "imageLabel": {
+  "message": "Analizar imágenes publicitarias explícitas"
+ },
+ "imageTitle": {
+  "message": "Clasificación opcional en el dispositivo de imágenes publicitarias de terceros."
+ },
+ "imageDisclosure": {
+  "message": "Opcional: las imágenes se descargan de sus servidores y se analizan en este dispositivo. Vetoly no las recibe."
+ },
+ "popupsLabel": {
+  "message": "Cerrar pestañas emergentes bloqueadas"
+ },
+ "popupsTitle": {
+  "message": "Cierra las pestañas que una página abrió por su cuenta cuando se bloquea su destino. Las pestañas que abres tú nunca se cierran."
+ },
+ "active": {
+  "message": "Activo en $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "En pausa en $HOST$",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "No disponible en esta página"
+ },
+ "trackingLabel": {
+  "message": "Quitar parámetros de seguimiento de los enlaces"
+ },
+ "trackingTitle": {
+  "message": "Elimina utm_*, fbclid, gclid y similares de las direcciones de las páginas que abres."
+ },
+ "zapButton": {
+  "message": "Ocultar un elemento"
+ },
+ "zapRestore": {
+  "message": "Restaurar elementos ocultos ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "Haz clic en el elemento que quieres ocultar. Esc cancela."
+ },
+ "zapDone": {
+  "message": "Oculto. Abre Vetoly de nuevo para restaurarlo."
+ },
+ "statusCounts": {
+  "message": "$NET$ reglas de red · $COS$ reglas de ocultación",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "Conjunto ampliado activo"
+ },
+ "statusNsfw": {
+  "message": "Protección NSFW activa"
+ },
+ "statusUpdated": {
+  "message": "Actualizado: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "Nunca"
+ },
+ "updateProblem": {
+  "message": "No se pudieron actualizar las reglas; siguen activas las guardadas."
+ },
+ "statusError": {
+  "message": "No se puede leer el estado"
+ },
+ "toggleFailed": {
+  "message": "No se pudo cambiar el ajuste de este sitio"
+ }
+}

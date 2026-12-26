@@ -1,0 +1,120 @@
+{
+ "appName": {
+  "message": "Vetoly"
+ },
+ "appDesc": {
+  "message": "विज्ञापन, ट्रैकर और पॉप-अप का मुफ़्त ब्लॉकर। साइट के अनुसार रोकें, क्षेत्रीय फ़िल्टर, बिना खाते और सर्वर के।"
+ },
+ "protectionTitle": {
+  "message": "इस साइट पर सुरक्षा"
+ },
+ "countLabel": {
+  "message": "इस पेज पर ब्लॉक (पिछले 5 मिनट)"
+ },
+ "counterUnavailable": {
+  "message": "इस पेज पर काउंटर उपलब्ध नहीं है"
+ },
+ "checking": {
+  "message": "नियमों की जाँच हो रही है..."
+ },
+ "update": {
+  "message": "अपडेट करें"
+ },
+ "reset": {
+  "message": "रीसेट"
+ },
+ "imageLabel": {
+  "message": "अश्लील विज्ञापन छवियों का विश्लेषण"
+ },
+ "imageTitle": {
+  "message": "तृतीय-पक्ष विज्ञापन छवियों का वैकल्पिक, डिवाइस पर वर्गीकरण।"
+ },
+ "imageDisclosure": {
+  "message": "वैकल्पिक: छवियाँ उनके सर्वर से डाउनलोड होकर इसी डिवाइस पर जाँची जाती हैं। Vetoly को छवि नहीं मिलती।"
+ },
+ "popupsLabel": {
+  "message": "ब्लॉक किए गए पॉप-अप टैब बंद करें"
+ },
+ "popupsTitle": {
+  "message": "जब किसी पेज द्वारा खुद खोले गए टैब का गंतव्य ब्लॉक हो, तो उसे बंद करता है। आपके खुद खोले टैब कभी बंद नहीं होते।"
+ },
+ "active": {
+  "message": "$HOST$ पर सक्रिय",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "paused": {
+  "message": "$HOST$ पर रोका गया",
+  "placeholders": {
+   "host": {
+    "content": "$1"
+   }
+  }
+ },
+ "unavailable": {
+  "message": "इस पेज पर उपलब्ध नहीं"
+ },
+ "trackingLabel": {
+  "message": "लिंक से ट्रैकिंग पैरामीटर हटाएँ"
+ },
+ "trackingTitle": {
+  "message": "आपके खोले पेजों के पतों से utm_*, fbclid, gclid जैसे पैरामीटर हटाता है।"
+ },
+ "zapButton": {
+  "message": "कोई तत्व छिपाएँ"
+ },
+ "zapRestore": {
+  "message": "छिपाए गए तत्व वापस लाएँ ($COUNT$)",
+  "placeholders": {
+   "count": {
+    "content": "$1"
+   }
+  }
+ },
+ "zapHelp": {
+  "message": "छिपाने के लिए तत्व पर क्लिक करें। रद्द करने के लिए Esc।"
+ },
+ "zapDone": {
+  "message": "छिपा दिया गया। वापस लाने के लिए Vetoly फिर खोलें।"
+ },
+ "statusCounts": {
+  "message": "$NET$ नेटवर्क नियम · $COS$ छिपाने के नियम",
+  "placeholders": {
+   "net": {
+    "content": "$1"
+   },
+   "cos": {
+    "content": "$2"
+   }
+  }
+ },
+ "statusExtended": {
+  "message": "विस्तारित सेट सक्रिय"
+ },
+ "statusNsfw": {
+  "message": "NSFW सुरक्षा सक्रिय"
+ },
+ "statusUpdated": {
+  "message": "अपडेट: $DATE$",
+  "placeholders": {
+   "date": {
+    "content": "$1"
+   }
+  }
+ },
+ "never": {
+  "message": "कभी नहीं"
+ },
+ "updateProblem": {
+  "message": "नियम अपडेट नहीं हो सके; सहेजे गए नियम सक्रिय रहेंगे।"
+ },
+ "statusError": {
+  "message": "स्थिति पढ़ी नहीं जा सकी"
+ },
+ "toggleFailed": {
+  "message": "इस साइट की सेटिंग बदली नहीं जा सकी"
+ }
+}
