@@ -1,0 +1,226 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_source",
+       "utm_medium",
+       "utm_campaign"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:utm_source|utm_medium|utm_campaign)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_term",
+       "utm_content",
+       "utm_id"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:utm_term|utm_content|utm_id)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_name",
+       "utm_brand",
+       "utm_social"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:utm_name|utm_brand|utm_social)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_social-type",
+       "fbclid",
+       "gclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:utm_social\\-type|fbclid|gclid)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "dclid",
+       "gbraid",
+       "wbraid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:dclid|gbraid|wbraid)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "gad_source",
+       "gad_campaignid",
+       "msclkid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:gad_source|gad_campaignid|msclkid)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "yclid",
+       "twclid",
+       "ttclid"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:yclid|twclid|ttclid)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "igshid",
+       "mc_eid",
+       "_hsenc"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:igshid|mc_eid|_hsenc)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "_hsmi",
+       "mkt_tok"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "[?&](?:_hsmi|mkt_tok)=",
+   "isUrlFilterCaseSensitive": true,
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ }
+]
